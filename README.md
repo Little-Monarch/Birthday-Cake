@@ -24,3 +24,7 @@ A generative typographic art animation in Python (`turtle` + `tkinter`) that bui
 ## Usage
 
 python3 Birthday.py
+
+## Aperçu
+
+![Aperçu](Imgs/preview.png)
